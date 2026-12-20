@@ -2,7 +2,7 @@
 
 **Founder & CEO of [Encipher Company Ltd](https://www.encipher.co.tz) · Software & integration engineer · Dar es Salaam, Tanzania 🇹🇿**
 
-I engineer the systems that operations run on — and I build them to keep running long after the pilot is over.
+I engineer the systems that operations run on — AI, data pipelines, automation and integration — and I build them to keep running long after the pilot is over.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseph--daudi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-daudi/)
 [![Encipher](https://img.shields.io/badge/Encipher-encipher.co.tz-111111?style=flat-square)](https://www.encipher.co.tz)
@@ -12,7 +12,7 @@ I engineer the systems that operations run on — and I build them to keep runni
 
 ### 🏢 What we build at Encipher
 
-Good software too often stops at the pilot. I started Encipher to close that gap — building operations software and integration platforms that African institutions can depend on and run themselves.
+Good software too often stops at the pilot. I started Encipher to close that gap — building operations software, AI and integration platforms that African institutions can depend on and run themselves.
 
 | Platform | In one line |
 |---|---|
@@ -25,16 +25,22 @@ Good software too often stops at the pilot. I started Encipher to close that gap
 
 ---
 
-### 🔌 Engineering background
+### 🧠 What I do
 
-- **Banking integration** — repeated WSO2 and ISO 8583 integration work for **CRDB Bank PLC** through Chakray, and first-line production support during a core banking system (CBS) migration.
-- **Event-driven pipelines** — Kafka consumers built for safe offset commits, per-key ordering, rate limiting and retries.
-- **Backend & APIs** — Python (Django, DRF, FastAPI), Node.js and GraphQL.
-- **Deployment** — Dockerised services and Ansible-automated deploys on AWS.
+- **AI & machine learning** — applied AI that does real work inside operations: document intelligence and computer vision that read IDs, invoices and claims and pass validated data to core systems.
+- **Chatbots & LLM assistants** — conversational assistants that answer customers and staff and connect to the business systems behind them.
+- **Intelligent automation** — taking the re-keying, chasing and manual approvals out of document- and approval-heavy workflows.
+- **Data pipelines** — event-driven pipelines on Apache Kafka, built for safe offset commits, per-key ordering, rate limiting and retries, moving data reliably between core systems.
+- **Banking & enterprise integration** — repeated WSO2 and ISO 8583 integration work for **CRDB Bank PLC** through Chakray, and first-line production support during a core banking system (CBS) migration.
+- **Backend, APIs & deployment** — Python (Django, DRF, FastAPI), Node.js and GraphQL; Dockerised services and Ansible-automated deploys on AWS.
 
 ### 🛠️ Tools I use
 
-`Python` `Django` `DRF` `FastAPI` `Java` `Kotlin` `Node.js` `GraphQL` `WSO2` `ISO 8583` `Apache Kafka` `PostgreSQL` `Redis` `Docker` `Ansible` `AWS`
+**Languages & backend:** `Python` `Django` `DRF` `FastAPI` `Java` `Kotlin` `Node.js` `GraphQL`
+
+**AI & data:** `LLMs` `Computer Vision` `Document AI` `Apache Kafka` `PostgreSQL` `Redis`
+
+**Integration & infra:** `WSO2` `ISO 8583` `Docker` `Ansible` `AWS`
 
 ---
 
