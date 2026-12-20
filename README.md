@@ -1,171 +1,41 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Joseph+Daudi&fontSize=60&fontColor=fff&fontAlignY=35&desc=Software+and+Data+Engineer&descAlignY=55&descSize=20" />
-</p>
+# Hi, I'm Joseph Daudi 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Software+%26+Data+Engineer;Building+Scalable+Data+Pipelines;Backend+%26+Enterprise+Integrations;Data-Driven+Platform+Builder;Machine+Learning+Engineer;Open+Source+Contributor" alt="Typing SVG" />
-</p>
+**Founder & CEO of [Encipher Company Ltd](https://www.encipher.co.tz) · Software & integration engineer · Dar es Salaam, Tanzania 🇹🇿**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=josedaudi&color=0e75b6&style=flat-square&label=Profile+Views" />
-  <a href="https://www.linkedin.com/in/joseph-daudi/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/github/followers/josedaudi?label=Followers&style=flat-square&color=0e75b6" />
-</p>
+I engineer the systems that operations run on — and I build them to keep running long after the pilot is over.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-joseph--daudi-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joseph-daudi/)
+[![Encipher](https://img.shields.io/badge/Encipher-encipher.co.tz-111111?style=flat-square)](https://www.encipher.co.tz)
+[![Email](https://img.shields.io/badge/Let's_talk-support%40encipher.co.tz-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:support@encipher.co.tz)
 
 ---
 
-## 👨‍💻 About Me
+### 🏢 What we build at Encipher
 
-I'm a **Software and Data Engineer** who specialises in building scalable backend systems, end-to-end data pipelines, and enterprise integrations that turn raw data into actionable insights. I thrive at the intersection of **backend engineering**, **data engineering**, and **machine learning** — designing data-driven platforms that are reliable, efficient, and built to grow.
+Good software too often stops at the pilot. I started Encipher to close that gap — building operations software and integration platforms that African institutions can depend on and run themselves.
 
-- 🔭 **Currently building:** Scalable data pipelines, ML-powered platforms, and enterprise integrations on AWS
-- 🌱 **Currently exploring:** dbt, Apache Kafka, and LLM-powered data workflows
-- 💬 **Ask me about:** Data Engineering, ML Pipelines, System Design, Django, Enterprise Integrations
-- 🤝 **Open to:** Collaborations on open-source data/backend/ML projects
-- ⚡ **Philosophy:** Code should be *scalable, efficient, and impactful*
+| Platform | In one line |
+|---|---|
+| ⛽ **[PetroLink](https://www.encipher.co.tz/platforms/petrolink)** | *Know every litre, the same day, across every station.* One daily record of stock, sales and cash for fuel station networks — so a loss is caught while it can still be explained. |
+| 🏦 **[PRISM](https://www.encipher.co.tz/platforms/prism)** | *Onboarding, lending and approvals that move in minutes and stand up to audit.* Banking operations for banks, microfinance, SACCOs and insurers. |
+| 📄 **[Documents Intelligence Engine](https://www.encipher.co.tz/platforms/documents-intelligence-engine)** | *Paper in, checked data out — no re-keying.* Reads IDs, invoices, statements and claims, validates them, and hands clean data to your core systems. |
+| 🚚 **[e-sync](https://www.encipher.co.tz/platforms/e-sync)** | *One live view of your whole fleet, whatever trackers you run.* Tracking, utilisation and driver insight across mixed tracker hardware. |
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=josedaudi&theme=tokyonight" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=josedaudi&theme=tokyonight" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=josedaudi&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=josedaudi&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=josedaudi&theme=tokyonight&no-frame=true&row=1&column=7" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=josedaudi&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</p>
+**Need a system your operation can't afford to lose?** → [encipher.co.tz](https://www.encipher.co.tz) · [support@encipher.co.tz](mailto:support@encipher.co.tz)
 
 ---
 
-## 🐍 Contribution Snake
+### 🔌 Engineering background
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/josedaudi/josedaudi/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/josedaudi/josedaudi/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake animation" src="https://raw.githubusercontent.com/josedaudi/josedaudi/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
+- **Banking integration** — repeated WSO2 and ISO 8583 integration work for **CRDB Bank PLC** through Chakray, and first-line production support during a core banking system (CBS) migration.
+- **Event-driven pipelines** — Kafka consumers built for safe offset commits, per-key ordering, rate limiting and retries.
+- **Backend & APIs** — Python (Django, DRF, FastAPI), Node.js and GraphQL.
+- **Deployment** — Dockerised services and Ansible-automated deploys on AWS.
 
----
+### 🛠️ Tools I use
 
-## 🛠️ Tech Stack
-
-<details open>
-<summary><b>Languages</b></summary>
-<br/>
-
-![Python](https://img.shields.io/badge/python-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?&style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?&style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?&style=for-the-badge&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%23316192.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Backend & Frameworks</b></summary>
-<br/>
-
-![Django](https://img.shields.io/badge/django-%23092E20.svg?&style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django%20REST-%23092E20.svg?&style=for-the-badge&logo=django&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/spring%20Boot-%236DB33F.svg?&style=for-the-badge&logo=springboot&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-%23339933.svg?&style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?&style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-</details>
-
-<details open>
-<summary><b>Data Engineering & ML</b></summary>
-<br/>
-
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-%23231F20.svg?&style=for-the-badge&logo=apachekafka&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-%23017CEE.svg?&style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-%23E25A1C.svg?&style=for-the-badge&logo=apachespark&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-%23FF694B.svg?&style=for-the-badge&logo=dbt&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?&style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?&style=for-the-badge&logo=numpy&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?&style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?&style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?&style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Databases</b></summary>
-<br/>
-
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?&style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%234479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?&style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?&style=for-the-badge&logo=redis&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-%234053D6.svg?&style=for-the-badge&logo=amazondynamodb&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-%23F80000.svg?&style=for-the-badge&logo=oracle&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>Cloud, DevOps & Infrastructure</b></summary>
-<br/>
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?&style=for-the-badge&logo=amazon-aws&logoColor=white)
-![GCP](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?&style=for-the-badge&logo=googlecloud&logoColor=white)
-![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230080FF.svg?&style=for-the-badge&logo=digitalOcean&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326CE5.svg?&style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%232496ED.svg?&style=for-the-badge&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?&style=for-the-badge&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?&style=for-the-badge&logo=githubactions&logoColor=white)
-![WSO2](https://img.shields.io/badge/WSO2-%23FF7300.svg?&style=for-the-badge&logo=wso2&logoColor=white)
-
-</details>
+`Python` `Django` `DRF` `FastAPI` `Java` `Kotlin` `Node.js` `GraphQL` `WSO2` `ISO 8583` `Apache Kafka` `PostgreSQL` `Redis` `Docker` `Ansible` `AWS`
 
 ---
 
-## ✨ Fun Facts
-
-- 🌍 Based in **East Africa** — building global-scale systems from the continent
-- ☕ Powered by coffee and clean architecture
-- 🧩 Enjoy breaking down complex system design problems into elegant solutions
-- 🎯 Believe the best code is the code you never had to write (automate everything)
-- 📚 Currently reading: *Designing Data-Intensive Applications* by Martin Kleppmann
-- 🚴 Outside of work: hiking, chess, and tinkering with side projects
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/joseph-daudi/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <!-- <a href="https://yourwebsite.com">
-    <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?&style=for-the-badge&logo=firefox&logoColor=white" />
-  </a> -->
-</p>
-
----
-
-<p align="center">
-  <i>"The best way to predict the future is to build it."</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
-</p>
+<sub>🤝 Open to client projects in banking, fuel, fleet and document-heavy operations — and to partnerships and engineering talent across East Africa.</sub>
