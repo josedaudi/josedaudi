@@ -17,7 +17,7 @@ Good software too often stops at the pilot. I started Encipher to close that gap
 | Platform | In one line |
 |---|---|
 | ⛽ **[PetroLink](https://www.encipher.co.tz/platforms/petrolink)** | *Know every litre, the same day, across every station.* One daily record of stock, sales and cash for fuel station networks — so a loss is caught while it can still be explained. |
-| 🏦 **[PRISM](https://www.encipher.co.tz/platforms/prism)** | *Onboarding, lending and approvals that move in minutes and stand up to audit.* Banking operations for banks, microfinance, SACCOs and insurers. |
+| 🏦 **[PRISM](https://www.encipher.co.tz/platforms/prism)** | *Onboarding, lending and approvals that move in minutes and stand up to audit.* Banking operations for banks, microfinance, SACCOs and insurers — workflow automation, AI/ML, AML checks and computer vision in one platform. |
 | 📄 **[Documents Intelligence Engine](https://www.encipher.co.tz/platforms/documents-intelligence-engine)** | *Paper in, checked data out — no re-keying.* Reads IDs, invoices, statements and claims, validates them, and hands clean data to your core systems. |
 | 🚚 **[e-sync](https://www.encipher.co.tz/platforms/e-sync)** | *One live view of your whole fleet, whatever trackers you run.* Tracking, utilisation and driver insight across mixed tracker hardware. |
 
@@ -27,9 +27,9 @@ Good software too often stops at the pilot. I started Encipher to close that gap
 
 ### 🧠 What I do
 
-- **AI & machine learning** — applied AI that does real work inside operations: document intelligence and computer vision that read IDs, invoices and claims and pass validated data to core systems.
+- **AI & machine learning** — applied AI that does real work inside operations. In **PRISM**, AI/ML, computer vision and anti-money-laundering (AML) checks run inside the onboarding, lending and approval workflows of financial institutions; in the Documents Intelligence Engine, they read invoices, statements and claims and pass validated data to core systems.
 - **Chatbots & LLM assistants** — conversational assistants that answer customers and staff and connect to the business systems behind them.
-- **Intelligent automation** — taking the re-keying, chasing and manual approvals out of document- and approval-heavy workflows.
+- **Intelligent automation** — taking the re-keying, chasing and manual approvals out of document- and approval-heavy workflows, as PRISM does for onboarding, lending and approvals.
 - **Data pipelines** — event-driven pipelines on Apache Kafka, built for safe offset commits, per-key ordering, rate limiting and retries, moving data reliably between core systems.
 - **Banking & enterprise integration** — repeated WSO2 and ISO 8583 integration work for **CRDB Bank PLC** through Chakray, and first-line production support during a core banking system (CBS) migration.
 - **Backend, APIs & deployment** — Python (Django, DRF, FastAPI), Node.js and GraphQL; Dockerised services and Ansible-automated deploys on AWS.
@@ -38,7 +38,7 @@ Good software too often stops at the pilot. I started Encipher to close that gap
 
 **Languages & backend:** `Python` `Django` `DRF` `FastAPI` `Java` `Kotlin` `Node.js` `GraphQL`
 
-**AI & data:** `LLMs` `Computer Vision` `Document AI` `Apache Kafka` `PostgreSQL` `Redis`
+**AI & data:** `LLMs` `Computer Vision` `Document AI` `AML` `Apache Kafka` `PostgreSQL` `Redis`
 
 **Integration & infra:** `WSO2` `ISO 8583` `Docker` `Ansible` `AWS`
 
